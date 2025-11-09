@@ -1,0 +1,18 @@
+# requirements.txt
+
+# Core Data Science Libraries
+pandas
+numpy
+
+# Machine Learning and Preprocessing (Scikit-learn)
+scikit-learn
+
+# Advanced Ensemble Model (Recommended in your plan)
+xgboost
+
+# Tool for saving/loading the final model and preprocessor
+joblib
+
+# Visualization and Reporting (Highly Recommended)
+matplotlib
+seaborn

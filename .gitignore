@@ -1,0 +1,23 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.db
+
+# Virtual environment
+venv/
+.venv/
+
+# Data and Models
+data/raw/
+data/processed/
+models/*.joblib
+
+# Jupyter and Results
+.ipynb_checkpoints/
+results/
+
+# OS and editor files
+.DS_Store
+.vscode/
