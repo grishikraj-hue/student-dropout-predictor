@@ -1,0 +1,11 @@
+student_id,predicted_class,risk_score,risk_tier
+206602,1,0.787854,High Risk (Immediate Action)
+218872,0,0.3844342,Low Risk (Monitor)
+206619,1,0.6740427,Medium Risk (Early Intervention)
+213588,0,0.34668335,Low Risk (Monitor)
+217956,0,0.23292302,Low Risk (Monitor)
+204738,1,0.771974,High Risk (Immediate Action)
+208000,1,0.58120817,Medium Risk (Early Intervention)
+214065,0,0.1648197,Low Risk (Monitor)
+202893,0,0.3953805,Low Risk (Monitor)
+201271,1,0.5723434,Medium Risk (Early Intervention)
